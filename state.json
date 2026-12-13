@@ -1,7 +1,7 @@
 {
   "bots": {
     "1.0": {
-      "last_processed": 1797148800,
+      "last_processed": 1797163200,
       "pending": {
         "side": "BUY",
         "entry": 64520.3,
@@ -13,7 +13,7 @@
       "signals": 1
     },
     "0.9": {
-      "last_processed": 1797148800,
+      "last_processed": 1797163200,
       "pending": {
         "side": "BUY",
         "entry": 64520.3,
@@ -25,5 +25,5 @@
       "signals": 1
     }
   },
-  "updated_at": "2026-12-13T13:11:10.245022+00:00"
+  "updated_at": "2026-12-13T17:02:21.777694+00:00"
 }
